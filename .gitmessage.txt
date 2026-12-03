@@ -1,0 +1,13 @@
+
+# <type>(<scope>): <日本語の変更概要>
+# 例: feat(routine): 半拍単位のカウント編集を追加
+#
+# 必要に応じて、変更の背景・理由を本文へ記述する。
+# 何を変えたかだけでなく、なぜ変えたかを記載する。
+# 関連Issueが実在する場合は末尾に Refs: #123 などを記載する。
+#
+# type: feat / fix / refactor / docs / style / test / chore / ci / build
+# scope例: library / routine / practice / audio / video / storage / ui / pwa
+# scopeは省略可能。概要は簡潔に、不要な句点を付けない。
+# 破壊的変更は ! と BREAKING CHANGE: を使用し、移行方法を記載する。
+# style はコード整形のみ。UIの外観変更は feat(ui) または fix(ui)。
